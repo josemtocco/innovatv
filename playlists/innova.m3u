@@ -27,6 +27,8 @@ https://pop.uniquetv.com.br/hls/tvplanaltonorte.m3u8
 https://live01.innovatv.tv.br/Hallo_Doc/index.m3u8
 #EXTINF:-1 tvg-logo="https://mw.innova.tv.br/assets/channels/2026/06/10/17/channels-6a28dcd94a1ca.png" tvg-name="Nsports" group-title="Esportes",Nsports
 https://live01.innovatv.tv.br/Nsports_1080/index.m3u8
+#EXTINF:-1 tvg-logo="https://mw.innova.tv.br/assets/channels/2026/06/09/36/channels-6a28d2d4c97e9.png" tvg-name="Play TV Horse" group-title="Esportes",Play TV Horse
+https://cdn-5.nxplay.com.br/PLAYHORSE_TV/index.m3u8?token=8SswUs_jKAOwDeZWaPqIKg&expires=1814468979
 #EXTINF:-1 tvg-logo="https://mw.innova.tv.br/assets/channels/2026/06/10/40/channels-6a28d57f4e468.png" tvg-name="TV da Pesca" group-title="Esportes",TV da Pesca
 https://isaocorp.cloudecast.com/tvdapesca/index.m3u8
 #EXTINF:-1 tvg-logo="https://mw.innova.tv.br/assets/channels/2026/07/13/30/channels-6a55a5f7579fc.png" tvg-name="AWTV" group-title="Filmes",AWTV
