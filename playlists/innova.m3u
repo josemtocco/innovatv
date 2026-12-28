@@ -33,6 +33,8 @@ https://video11.logicahost.com.br/detetives/detetives/playlist.m3u8
 https://stmv1.transmissaodigital.com/tvkidmais/tvkidmais/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://mw.innova.tv.br/assets/channels/2026/08/06/10/channels-6a74d8a9267bc.png" tvg-name="FM TV" group-title="Musica",FM TV
 https://video08.logicahost.com.br/fmtvbr/fmtvbr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://mw.innova.tv.br/assets/channels/2026/06/10/23/channels-6a28d4c7ba0da.png" tvg-name="Republic" group-title="Noticias",Republic
+https://flu.playgo.tv.br/republic/index.m3u8
 #EXTINF:-1 tvg-logo="https://mw.innova.tv.br/assets/channels/2026/06/10/21/channels-6a28de878c085.png" tvg-name="TV Judaica" group-title="Religioso",TV Judaica
 https://streaming.tvjudaica.com/main.m3u8
 #EXTINF:-1 tvg-logo="https://mw.innova.tv.br/assets/channels/2026/07/14/1/channels-6a55a70d5dd8d.png" tvg-name="Séries Classic" group-title="Series",Séries Classic
